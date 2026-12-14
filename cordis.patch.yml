@@ -1,0 +1,16 @@
+# dsh-github-strict 组合包 patch：只插入自己的行，不覆盖任何内置行。
+- insert:
+    - id: github-strict
+      name: 'dsh-github-strict'
+      config:
+        tokenRef: GITHUB_TOKEN
+        defaultOwnerRepo: ''
+        allowedActions:
+          - issue.create
+          - issue.comment
+          - issue.close
+          - pr.create
+          - pr.merge
+          - file.write
+          - action.dispatch
+          - release.create
