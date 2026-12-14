@@ -12,5 +12,6 @@
           - pr.create
           - pr.merge
           - file.write
+          - branch.create
           - action.dispatch
           - release.create
