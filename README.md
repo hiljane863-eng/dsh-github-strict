@@ -12,7 +12,7 @@
 - **429 自动退避重试**，每次结果都带回 `x-ratelimit-remaining / reset` 速率限制。
 - **令牌只进 Authorization 头**，返回值只含指纹（如 `ghp…123`），永不回显完整令牌。
 
-## 工具清单（16 个，命名以 ghd_ 开头，与其它 GitHub 插件不冲突）
+## 工具清单（17 个，命名以 ghd_ 开头，与其它 GitHub 插件不冲突）
 
 | 工具 | 类型 | 作用 |
 | --- | --- | --- |
@@ -30,6 +30,7 @@
 | `ghd_pr_create` | 写 | 创建 PR（审批） |
 | `ghd_pr_merge` | 写 | 合并 PR、可选删源分支（审批） |
 | `ghd_file_write` | 写 | 创建 / 更新 / 删除仓库文件（审批） |
+| `ghd_branch_create` | 写 | 创建分支（审批） |
 | `ghd_action_dispatch` | 写 | 触发 workflow_dispatch 工作流（审批） |
 | `ghd_release_create` | 写 | 创建 Release（审批） |
 
