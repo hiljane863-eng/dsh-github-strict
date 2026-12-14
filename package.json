@@ -1,0 +1,47 @@
+{
+  "name": "dsh-github-strict",
+  "version": "0.1.0",
+  "description": "直连 GitHub 的 DSH 严格插件：PAT/凭据直连，仓库、Issue、PR、Actions、文件、Release 全控制；所有远程写操作过审批卡，令牌永不写入配置。",
+  "type": "module",
+  "main": "lib/index.js",
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "icon.svg"
+  ],
+  "keywords": [
+    "dsh-plugin",
+    "github",
+    "git",
+    "issues",
+    "pull-requests",
+    "actions",
+    "ci",
+    "releases"
+  ],
+  "license": "MIT",
+  "scripts": {
+    "prepare": "node -e \"console.log('[dsh-github-strict] source-only bundle, no build step')\""
+  },
+  "engines": {
+    "node": ">=22.0.0",
+    "dsh": ">=0.2.1 <0.3.0"
+  },
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": ">=0.2.1 <0.3.0",
+    "@deepseek-ai/dsh-credentials": ">=0.2.1 <0.3.0",
+    "@deepseek-ai/schemastery": "^3.18.0"
+  }
+}
