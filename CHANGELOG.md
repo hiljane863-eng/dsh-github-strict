@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.1 (2026-12-14)
+
+- 修复 ghd_status 返回值含 undefined 字段导致的序列化错误
+- 新增 ghd_branch_create 工具（17 个工具）
+- 速率限制字段在无响应头时返回空对象
+
 ## 0.1.0 (2026-12-14)
 
 - 首个版本：16 个 ghd_* 工具（直连登录、仓库、Issue、PR、Actions、文件、Release）
