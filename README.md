@@ -1,6 +1,6 @@
 # dsh-github-strict
 
-直连 GitHub 的 DeepSeek Harness（DSH）**严格插件**。用你自己的 GitHub 账号（Google 账号登录的 GitHub 也一样）直连 api.github.com，
+直连 GitHub 的 DeepSeek Harness（DSH）**严格插件**（兼容 DSH 0.4.x）。用你自己的 GitHub 账号（Google 账号登录的 GitHub 也一样）直连 api.github.com，
 在 DSH 里直接控制仓库、Issue、PR、Actions、文件与 Release。
 
 ## 严格设计（为什么说它"严格"）
