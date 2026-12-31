@@ -1,7 +1,7 @@
 {
   "name": "dsh-github-strict",
-  "version": "0.1.1",
-  "description": "直连 GitHub 的 DSH 严格插件：PAT/凭据直连，仓库、Issue、PR、Actions、文件、Release 全控制；所有远程写操作过审批卡，令牌永不写入配置。",
+  "version": "0.2.0",
+  "description": "直连 GitHub 的 DSH 严格插件（0.4 兼容版）：PAT/凭据直连，仓库、Issue、PR、Actions、文件、Release 全控制；所有远程写操作过审批卡，令牌永不写入配置。",
   "type": "module",
   "main": "lib/index.js",
   "files": [
@@ -27,7 +27,7 @@
   },
   "engines": {
     "node": ">=22.0.0",
-    "dsh": ">=0.2.1 <0.3.0"
+    "dsh": "^0.4.0-rc.2"
   },
   "dsh": {
     "manifestVersion": 1,
@@ -40,8 +40,8 @@
     "./package.json": "./package.json"
   },
   "peerDependencies": {
-    "@deepseek-ai/dsh-tools": ">=0.2.1 <0.3.0",
-    "@deepseek-ai/dsh-credentials": ">=0.2.1 <0.3.0",
-    "@deepseek-ai/schemastery": "^3.18.0"
+    "@deepseek-ai/dsh-tools": "^0.4.0-rc.2",
+    "@deepseek-ai/dsh-credentials": "^0.4.0-rc.2",
+    "@deepseek-ai/schemastery": "^3.21.0"
   }
 }
